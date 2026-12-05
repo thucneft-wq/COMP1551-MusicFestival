@@ -67,6 +67,9 @@ Do not run the live evidence harnesses unintentionally: they create or change
 test data and require their own explicit setup and confirmation.
 
 SUBMISSION FILES
-Submit the PDF report, this source ZIP and MusicFestival_Complete_Demo.mp4 as
-separate files in the relevant Moodle upload areas. The Word report is retained
-as an editable copy. Video: 23:09; Part B Windows Forms begins at 13:05.
+The lecturer requests the source-code and video links inside the submitted PDF report.
+Source code: https://github.com/thucneft-wq/COMP1551-MusicFestival
+Video: https://drive.google.com/file/d/1I_ivVHDHFlPBE_5H88Xai0UOR8jzCGbA/view?usp=drivesdk
+Submit the updated PDF through the relevant Moodle upload area. Keep the ZIP,
+Word report and local MP4 as backup copies unless separately requested.
+Video: 23:09; Part B Windows Forms begins at 13:05.
