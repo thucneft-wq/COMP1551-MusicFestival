@@ -1,0 +1,36 @@
+Evidence runner verification - 20 October 2026
+
+Scope: optional helper only. No edits to the coursework application's C# source,
+existing SQL scripts, draw.io files, or Word report. No live database test executed
+by the assistant during preparation. No credentials requested through chat.
+
+Build environment: .NET SDK 8.0.404, cached dependencies from the existing local
+NuGet package cache. Output isolated under Task3/.evidence-build.
+Network vulnerability metadata was unavailable; package vulnerability auditing
+was skipped for the local restore command only, not claimed as verified.
+
+Checks performed:
+- Evidence helper build: succeeded with zero warnings and zero errors.
+- Existing application build into isolated app directory: succeeded.
+- Actual child-process offline menu parsing and normal exit: passed.
+- Actual view/controller/service input plans with in-memory repository:
+  Crew, Performer, Vendor Add/Edit, Edit/Delete cancellation, no-op Edit,
+  Delete and missing-ID handling: passed.
+- Snapshot equality/difference and listing ID/contact assertions: passed.
+- Reject untracked rows and missing test identity: passed.
+- Console-output password redaction: passed.
+- PowerShell launcher syntax parser: zero errors.
+- Empty confirmation: cancelled before database connection/password prompt.
+
+Evidence classification:
+OFFLINE VERIFIED: helper build, selected input plans, selected safety checks.
+NOT YET VERIFIED: live MySQL run, permissions, end-to-end persisted results,
+full restoration of baseline after live tests, report-ready live evidence.
+
+The tests are not proof that every helper failure path is covered. All live
+failures stop further writes, and the output explicitly warns that test rows
+may remain. No automated retry or broad cleanup is used.
+
+Next: user launches Run-Evidence.ps1, reads the write/delete impact, types
+RUN TESTS, and enters festival_app password locally. Review the resulting
+results.json and raw evidence before adding PASS claims to the Word report.

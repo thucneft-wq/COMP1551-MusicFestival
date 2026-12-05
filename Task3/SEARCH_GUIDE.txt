@@ -1,0 +1,74 @@
+COMP1551 Task 3 - Optional partial-name/email search
+Date: 20 October 2026
+AI attribution: OpenAI ChatGPT. Generated guidance; read and understand before use.
+
+SCOPE AND STATUS
+Implemented: menu 6, partial name OR email search, complete role details, PersonID
+ordering, input validation, cancellation and distinct empty/error messages.
+Existing choices 0-5 keep their meanings. No schema, seed, database privileges,
+write-repository implementation, historical report or evidence changes are needed.
+VERIFIED OFFLINE: 347 checks passed, 0 failed (309 regression + 38 search checks).
+The old menu out-of-range case now uses 7 rather than the newly valid 6; SQL
+parameter-count assertions include the added optional @Search parameter.
+NOT VERIFIED: the new query's execution/collation behavior on the student's MySQL.
+Offline fixture matching does not prove MySQL behavior or persistence.
+Do not relabel historical live CRUD results as live verification of this extension.
+
+TRACE ONE SEARCH
+1. ConsoleView.ReadMenuChoice accepts 6 without renumbering old actions.
+2. FestivalController.SearchRecords asks ConsoleView.ReadSearchTerm for text.
+   The view trims outer whitespace, retries blank/overlong input, and returns
+   null for /cancel (case-insensitive) or EOF. Zero is a literal term, not Back.
+3. FestivalService.Search validates 1-254 UTF-16 code units again, then calls
+   IPersonRepository.Search. This interface is the contract, not a SQL implementation.
+4. PersonRepository.Search validates before reading credentials, then reuses
+   ReadRecords with the optional search argument in a read-only snapshot.
+   Each of the three SELECTs uses the same parent-name/email predicate:
+     AND (@Search IS NULL OR LOCATE(@Search, p.Name COLLATE utf8mb4_0900_as_ci) > 0
+                          OR LOCATE(@Search, p.Email) > 0)
+   @Search is a typed VarChar parameter, not concatenated SQL text.
+   LOCATE finds a literal substring; %, _ and quotes are not wildcard instructions.
+   Search deliberately ignores case but preserves accent distinctions. Name uses
+   a query-only utf8mb4_0900_as_ci collation, matching the existing Email collation.
+   The database default remains utf8mb4_0900_as_cs; no schema or stored value changes.
+   Confirm actual behavior in live acceptance testing.
+   For older listing/ID/write-snapshot callers, @Search is NULL: no search filter.
+5. The existing materializer reconstructs each person with all their genres or
+   categories. The service validates identities and sorts by PersonID.
+6. ConsoleView.ShowSearchResults uses the shared person renderer. No matches
+   displays a helpful message and total 0; a read exception displays a failure,
+   never a misleading empty-success result. Enter returns to the main menu.
+
+READ-ONLY MANUAL ACCEPTANCE (PENDING)
+Close the old executable, then run .\Run-Local.ps1 from Task3.
+Use the existing festival_app account. Never paste its password into chat.
+No new permission is required: search uses the existing SELECT privileges.
+Assuming the six seed people remain unchanged, check these cases using option 6:
+  lex                -> Alex Morgan (101), with both genres
+  MORGAN             -> Alex Morgan (101), tests query-only case-insensitive matching
+  crew@              -> Taylor Green (201) and Casey Brown (202)
+  vendor@            -> Jordan White (301), Riley Jones (302), all three categories
+  @example.com       -> all six people, each once
+  zzzznotfound       -> no matching records, Total records: 0
+  % or _             -> no matches in the seed data, not a wildcard listing
+  blank line         -> local validation message; retry a valid term
+  /cancel            -> main menu without a query or extra pause
+Finally choose 2: all six seed people should still be present.
+These are expected results, not recorded outcomes. Do not add/delete data for this test.
+Capture actual console results for name search, email search and no matches.
+Keep new evidence separate from the earlier CRUD run and screenshots.
+
+LIMITS AND FOLLOW-UP
+This is substring search, not fuzzy matching, regex, sorting or pagination.
+Substring predicates can scan many rows; no large-data performance claim is made.
+Search results are a read-time snapshot, not a lock held while the user reads.
+After live acceptance, add an extension subsection/screenshots and update the class
+diagram with the new methods. Existing report/diagrams are deliberately preserved
+in this implementation turn; they do not yet document this optional extension.
+Preserve old verification counts and dates; append the new results separately.
+
+SOURCES
+MySQL 8.4 Reference Manual, String Functions and Operators (LOCATE):
+https://dev.mysql.com/doc/refman/8.4/en/string-functions.html
+MySQL 8.4 Reference Manual, Case Sensitivity in String Searches:
+https://dev.mysql.com/doc/refman/8.4/en/case-sensitivity.html

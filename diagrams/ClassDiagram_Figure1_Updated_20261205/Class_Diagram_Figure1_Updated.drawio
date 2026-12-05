@@ -1,0 +1,657 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" agent="draw.io compatible XML" version="29.0.0" type="device">
+  <diagram id="Domain-classes" name="Domain classes">
+    <mxGraphModel dx="1200" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1210" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" style="" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Person" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="350" y="10" width="500" height="376" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Person">
+          <mxGeometry x="0" y="0" width="500" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Person">
+          <mxGeometry x="0" y="44" width="500" height="241" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Person">
+          <mxGeometry x="0" y="285" width="500" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="Person" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=3;" vertex="1" parent="Person">
+          <mxGeometry x="0" y="6" width="500" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="- personId: int {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="53" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="- name: string" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="78" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="- telephone: string" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="103" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="- email: string" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="128" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" value="+ PersonId: int {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="153" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" value="+ Name: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="178" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" value="+ Telephone: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="203" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" value="+ Email: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="228" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" value="+ Role: Role {get, abstract}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="253" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" value="+ UpdateContact(name: string," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="294" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" value="    telephone: string, email: string): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="319" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" value="+ GetRoleDetails(): string" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=2;" vertex="1" parent="Person">
+          <mxGeometry x="14" y="344" width="476" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Role" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="20" y="80" width="245" height="157" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Role">
+          <mxGeometry x="0" y="0" width="245" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Role">
+          <mxGeometry x="0" y="66" width="245" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" value="(enumeration)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Role">
+          <mxGeometry x="0" y="4" width="245" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" value="Role" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="Role">
+          <mxGeometry x="0" y="28" width="245" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" value="Performer" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Role">
+          <mxGeometry x="14" y="75" width="221" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" value="Crew" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Role">
+          <mxGeometry x="14" y="100" width="221" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" value="Vendor" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Role">
+          <mxGeometry x="14" y="125" width="221" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="role-type" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;dashed=1;endArrow=open;endFill=0;exitX=0;exitY=0.4;entryX=1;entryY=0.5;" edge="1" parent="1" source="Person" target="Role">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Performer" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="10" y="470" width="370" height="276" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Performer">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Performer">
+          <mxGeometry x="0" y="44" width="370" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Performer">
+          <mxGeometry x="0" y="185" width="370" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" value="Performer" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="Performer">
+          <mxGeometry x="0" y="6" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" value="- fee: decimal" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="53" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" value="- genres: List&amp;lt;Genre&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="78" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n33" value="+ Fee: decimal {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="103" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n34" value="+ Genres: IReadOnlyList&amp;lt;Genre&amp;gt; {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="128" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n35" value="+ Role: Role {get, override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="153" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n36" value="+ UpdateDetails(fee: decimal," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="194" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n37" value="    genres: IEnumerable&amp;lt;Genre&amp;gt;): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="219" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n38" value="+ GetRoleDetails(): string {override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Performer">
+          <mxGeometry x="14" y="244" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Crew" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="415" y="470" width="370" height="376" as="geometry" />
+        </mxCell>
+        <mxCell id="n40" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Crew">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n41" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Crew">
+          <mxGeometry x="0" y="44" width="370" height="216" as="geometry" />
+        </mxCell>
+        <mxCell id="n42" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Crew">
+          <mxGeometry x="0" y="260" width="370" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="n43" value="Crew" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="Crew">
+          <mxGeometry x="0" y="6" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n44" value="- hourlyRate: decimal" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="53" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n45" value="- employmentType: EmploymentType" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="78" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n46" value="- weeklyHours: int" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="103" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n47" value="+ HourlyRate: decimal {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="128" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n48" value="+ EmploymentType:" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="153" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n49" value="    EmploymentType {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="178" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n50" value="+ WeeklyHours: int {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="203" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n51" value="+ Role: Role {get, override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="228" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n52" value="+ UpdateDetails(hourlyRate: decimal," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="269" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n53" value="    employmentType: EmploymentType," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="294" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n54" value="    weeklyHours: int): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="319" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n55" value="+ GetRoleDetails(): string {override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Crew">
+          <mxGeometry x="14" y="344" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Vendor" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="820" y="470" width="370" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="n57" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Vendor">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n58" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Vendor">
+          <mxGeometry x="0" y="44" width="370" height="166" as="geometry" />
+        </mxCell>
+        <mxCell id="n59" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Vendor">
+          <mxGeometry x="0" y="210" width="370" height="116" as="geometry" />
+        </mxCell>
+        <mxCell id="n60" value="Vendor" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="Vendor">
+          <mxGeometry x="0" y="6" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n61" value="- businessName: string" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="53" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n62" value="- categories: List&amp;lt;ProductCategory&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="78" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n63" value="+ BusinessName: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="103" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n64" value="+ Categories:" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="128" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n65" value="    IReadOnlyList&amp;lt;ProductCategory&amp;gt; {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="153" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n66" value="+ Role: Role {get, override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="178" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n67" value="+ UpdateDetails(businessName: string," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="219" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n68" value="    categories:" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="244" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n69" value="    IEnumerable&amp;lt;ProductCategory&amp;gt;): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="269" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n70" value="+ GetRoleDetails(): string {override}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Vendor">
+          <mxGeometry x="14" y="294" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="inheritance-junction" value="" style="ellipse;fillColor=none;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="599" y="435" width="2" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="inherits-Performer" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=0.5;" edge="1" parent="1" source="Performer" target="inheritance-junction">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="436" />
+              <mxPoint x="600" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inherits-Crew" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=0.5;" edge="1" parent="1" source="Crew" target="inheritance-junction">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="436" />
+              <mxPoint x="600" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inherits-Vendor" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;exitX=0.5;exitY=0;entryX=0.5;entryY=0.5;" edge="1" parent="1" source="Vendor" target="inheritance-junction">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="436" />
+              <mxPoint x="600" y="436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inherits-person" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;endArrow=block;endFill=0;endSize=18;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="inheritance-junction" target="Person">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Genre" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="10" y="990" width="370" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n73" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Genre">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n74" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="Genre">
+          <mxGeometry x="0" y="44" width="370" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n75" value="Genre" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="Genre">
+          <mxGeometry x="0" y="6" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n76" value="+ GenreId: int {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Genre">
+          <mxGeometry x="14" y="53" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n77" value="+ Name: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="Genre">
+          <mxGeometry x="14" y="78" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="EmploymentType" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="415" y="990" width="370" height="132" as="geometry" />
+        </mxCell>
+        <mxCell id="n79" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="0" y="0" width="370" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n80" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="0" y="66" width="370" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n81" value="(enumeration)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="0" y="4" width="370" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n82" value="EmploymentType" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="0" y="28" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n83" value="FullTime" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="14" y="75" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n84" value="PartTime" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="EmploymentType">
+          <mxGeometry x="14" y="100" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductCategory" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="820" y="990" width="370" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="n86" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="ProductCategory">
+          <mxGeometry x="0" y="0" width="370" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="n87" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="ProductCategory">
+          <mxGeometry x="0" y="44" width="370" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n88" value="ProductCategory" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="ProductCategory">
+          <mxGeometry x="0" y="6" width="370" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n89" value="+ CategoryId: int {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ProductCategory">
+          <mxGeometry x="14" y="53" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n90" value="+ Name: string {get}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=18;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ProductCategory">
+          <mxGeometry x="14" y="78" width="346" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="association-Performer" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="Performer" target="Genre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="association-Performerlabel0" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=18;fontColor=#111111;" vertex="1" connectable="0" parent="association-Performer">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="-25" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="association-Performerlabel1" value="2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=18;fontColor=#111111;" vertex="1" connectable="0" parent="association-Performer">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-22" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n91" value="genres" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="213" y="940" width="150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="association-Vendor" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="Vendor" target="ProductCategory">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="association-Vendorlabel0" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=18;fontColor=#111111;" vertex="1" connectable="0" parent="association-Vendor">
+          <mxGeometry x="-1" y="0" relative="1" as="geometry">
+            <mxPoint x="-25" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="association-Vendorlabel1" value="3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=18;fontColor=#111111;" vertex="1" connectable="0" parent="association-Vendor">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-22" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="n92" value="categories" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1023" y="940" width="150" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="employment-type" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;dashed=1;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="Crew" target="EmploymentType">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n93" value="+ public   - private   {get} read only   Italics = abstract   Subclasses are sealed" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1140" width="1180" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="n94" value="Constructors and validation helpers omitted. Counts 2/3 are a fixed design decision." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1172" width="1180" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="Application-classes" name="Application classes">
+    <mxGraphModel dx="1200" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1500" math="0" shadow="0" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FestivalController" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="10" y="10" width="520" height="373" as="geometry" />
+        </mxCell>
+        <mxCell id="n2" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalController">
+          <mxGeometry x="0" y="0" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n3" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalController">
+          <mxGeometry x="0" y="66" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n4" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalController">
+          <mxGeometry x="0" y="132" width="520" height="241" as="geometry" />
+        </mxCell>
+        <mxCell id="n5" value="(controller)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="0" y="4" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n6" value="FestivalController" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="FestivalController">
+          <mxGeometry x="0" y="28" width="520" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n7" value="- view: ConsoleView {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="75" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n8" value="- service: FestivalService {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="100" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n9" value="+ FestivalController(view: ConsoleView," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="141" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n10" value="    service: FestivalService)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="166" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n11" value="+ Run(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="191" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n12" value="+ AddRecord(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="216" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n13" value="+ ViewAll(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="241" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n14" value="+ ViewByRole(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="266" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n15" value="+ EditRecord(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="291" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n16" value="+ DeleteRecord(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="316" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n17" value="+ SearchRecords(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalController">
+          <mxGeometry x="14" y="341" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="ConsoleView" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="590" y="10" width="600" height="573" as="geometry" />
+        </mxCell>
+        <mxCell id="n19" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="0" y="0" width="600" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n20" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="0" y="66" width="600" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n21" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="0" y="132" width="600" height="441" as="geometry" />
+        </mxCell>
+        <mxCell id="n22" value="(view)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="0" y="4" width="600" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n23" value="ConsoleView" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="0" y="28" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n24" value="- input: TextReader {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="75" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n25" value="- output: TextWriter {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="100" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n26" value="+ ConsoleView(input: TextReader, output: TextWriter)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="141" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n27" value="+ ReadMenuChoice(): int" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="166" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n28" value="+ ReadRole(): Role?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="191" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n29" value="+ ReadSearchTerm(): string?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="216" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n30" value="+ ShowSearchResults(people: IReadOnlyList&amp;lt;Person&amp;gt;," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="241" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n31" value="    term: string): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="266" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n32" value="+ ReadPersonId(action: string): int?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="291" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n33" value="+ ReadPerson(role: Role, genres: IReadOnlyList&amp;lt;Genre&amp;gt;," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="316" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n34" value="    categories: IReadOnlyList&amp;lt;ProductCategory&amp;gt;," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="341" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n35" value="    original: Person? = null): Person?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="366" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n36" value="+ ReadReplacementEmail(): string?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="391" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n37" value="+ ConfirmAdd(person: Person): bool" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="416" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n38" value="+ ConfirmChange(person: Person, delete: bool): bool" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="441" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n39" value="+ ShowRecords(people: IReadOnlyList&amp;lt;Person&amp;gt;," style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="466" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n40" value="    role: Role? = null): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="491" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n41" value="+ ShowMessage(message: string): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="516" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n42" value="+ WaitForReturn(): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="ConsoleView">
+          <mxGeometry x="14" y="541" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-view" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;endArrow=open;endFill=0;exitX=1;exitY=0.3;entryX=0;entryY=0.2;" edge="1" parent="1" source="FestivalController" target="ConsoleView">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-viewlabel0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=21;fontColor=#111111;" vertex="1" connectable="0" parent="controller-view">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-15" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="FestivalService" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="10" y="470" width="520" height="398" as="geometry" />
+        </mxCell>
+        <mxCell id="n44" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalService">
+          <mxGeometry x="0" y="0" width="520" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n45" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalService">
+          <mxGeometry x="0" y="66" width="520" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="n46" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="FestivalService">
+          <mxGeometry x="0" y="107" width="520" height="291" as="geometry" />
+        </mxCell>
+        <mxCell id="n47" value="(service)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="0" y="4" width="520" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n48" value="FestivalService" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="FestivalService">
+          <mxGeometry x="0" y="28" width="520" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n49" value="- repository: IPersonRepository {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="75" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n50" value="+ FestivalService(repository: IPersonRepository)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="116" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n51" value="+ GetAll(): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="141" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n52" value="+ Search(term: string): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="166" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n53" value="+ GetByRole(role: Role): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="191" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n54" value="+ GetById(personId: int): Person?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="216" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n55" value="+ GetGenres(): IReadOnlyList&amp;lt;Genre&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="241" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n56" value="+ GetCategories():" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="266" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n57" value="    IReadOnlyList&amp;lt;ProductCategory&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="291" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n58" value="+ Add(person: Person): int" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="316" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n59" value="+ Edit(original: Person, replacement: Person): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="341" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n60" value="+ Delete(original: Person): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="FestivalService">
+          <mxGeometry x="14" y="366" width="496" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-service" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;endArrow=open;endFill=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="FestivalController" target="FestivalService">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-servicelabel0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=21;fontColor=#111111;" vertex="1" connectable="0" parent="controller-service">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="18" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="IPersonRepository" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="590" y="700" width="600" height="373" as="geometry" />
+        </mxCell>
+        <mxCell id="n62" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="0" y="0" width="600" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n63" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="0" y="66" width="600" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="n64" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="0" y="107" width="600" height="266" as="geometry" />
+        </mxCell>
+        <mxCell id="n65" value="(interface)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="0" y="4" width="600" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n66" value="IPersonRepository" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="0" y="28" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n67" value="+ GetAll(): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="116" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n68" value="+ Search(term: string): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="141" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n69" value="+ GetByRole(role: Role): IReadOnlyList&amp;lt;Person&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="166" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n70" value="+ GetById(personId: int): Person?" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="191" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n71" value="+ GetGenres(): IReadOnlyList&amp;lt;Genre&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="216" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n72" value="+ GetCategories(): IReadOnlyList&amp;lt;ProductCategory&amp;gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="241" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n73" value="+ EmailExists(email: string, excludeId: int? = null): bool" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="266" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n74" value="+ Insert(person: Person): int" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="291" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n75" value="+ Update(original: Person, replacement: Person): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="316" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n76" value="+ Delete(original: Person): void" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="IPersonRepository">
+          <mxGeometry x="14" y="341" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="service-contract" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;endArrow=open;endFill=0;exitX=1;exitY=0.65;entryX=0;entryY=0.3;" edge="1" parent="1" source="FestivalService" target="IPersonRepository">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="service-contractlabel0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontFamily=Arial;fontSize=21;fontColor=#111111;" vertex="1" connectable="0" parent="service-contract">
+          <mxGeometry x="1" y="0" relative="1" as="geometry">
+            <mxPoint x="-16" y="-18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PersonRepository" value="" style="group;" vertex="1" parent="1">
+          <mxGeometry x="590" y="1130" width="600" height="198" as="geometry" />
+        </mxCell>
+        <mxCell id="n78" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="0" y="0" width="600" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="n79" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="0" y="66" width="600" height="41" as="geometry" />
+        </mxCell>
+        <mxCell id="n80" value="" style="rounded=0;html=1;fillColor=#ffffff;strokeColor=#222222;strokeWidth=2.2;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="0" y="107" width="600" height="91" as="geometry" />
+        </mxCell>
+        <mxCell id="n81" value="(repository)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=19;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="0" y="4" width="600" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n82" value="PersonRepository" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=25;fontColor=#111111;align=center;verticalAlign=middle;spacing=0;fontStyle=1;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="0" y="28" width="600" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="n83" value="- connectionString: Func&amp;lt;string&amp;gt; {readonly}" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="14" y="75" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n84" value="+ PersonRepository(connectionString: Func&amp;lt;string&amp;gt;)" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="14" y="116" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n85" value="Implements every operation in IPersonRepository." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="14" y="141" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="n86" value="Public operation signatures are shown above." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=21;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="PersonRepository">
+          <mxGeometry x="14" y="166" width="576" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="implements" value="" style="html=1;rounded=0;strokeColor=#222222;strokeWidth=2.2;fontFamily=Arial;fontSize=20;fontColor=#111111;endArrow=none;dashed=1;endArrow=block;endFill=0;endSize=18;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="PersonRepository" target="IPersonRepository">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n87" value="Solid arrow = stored collaborator; end 1 = one per object. Dashed hollow triangle = implements." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1380" width="1180" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="n88" value="Public workflow API shown. Private/internal helpers, exceptions and bootstrap/configuration are omitted." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1410" width="1180" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="n89" value="ConsoleView and PersonRepository are partial classes: their files describe one class each." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1440" width="1180" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="n90" value="Types and parameter names match the Task 3 C# source reviewed on 20 October 2026." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=20;fontColor=#111111;align=left;verticalAlign=middle;spacing=0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="1470" width="1180" height="26" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,380 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device" version="24.7.17">
+  <diagram id="WF1" name="WF1 Main menu">
+    <mxGraphModel dx="1000" dy="554" grid="0" gridSize="8" page="1" pageScale="1" pageWidth="1000" pageHeight="554" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="" style="rounded=0;html=0;strokeColor=#465160;fillColor=#161B22;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="554" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#242B35;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="&gt;_" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="32" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="MusicFestival  /  Console" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=16;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="66" y="10" width="680" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="—" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="864" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="□" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="×" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="956" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="MUSIC FESTIVAL" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=28;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="72" width="900" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="CONTACT &amp; ROLE MANAGEMENT" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="112" width="920" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="153" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="MAIN MENU" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=17;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="920" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="[1]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="214" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="Add record" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="214" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="[2]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="252" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="View all records" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="252" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="[3]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="290" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="View records by role" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="290" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="[4]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="328" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="Edit record" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="328" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="[5]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="366" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="Delete record" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="366" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="[0]" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="414" width="58" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="Exit" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="120" y="414" width="800" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="Select option [0-5] &gt; _" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=23;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="476" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" value="Type a number, then press Enter." style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=17;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="517" width="920" height="24" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="WF2" name="WF2 Edit and validation">
+    <mxGraphModel dx="1000" dy="646" grid="0" gridSize="8" page="1" pageScale="1" pageWidth="1000" pageHeight="646" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="" style="rounded=0;html=0;strokeColor=#465160;fillColor=#161B22;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="646" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#242B35;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="&gt;_" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="32" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="MusicFestival  /  Console" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=16;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="66" y="10" width="680" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="—" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="864" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="□" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="×" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="956" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="EDIT RECORD / CREW" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=28;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="72" width="900" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="PersonID: 201   |   Role: Crew   |   ID and role are read-only" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="112" width="920" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="153" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="CONTACT DETAILS" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=17;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="176" width="920" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Name" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="212" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="Taylor Green" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="212" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="Telephone" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="246" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="000000201" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="246" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="Email" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="taylor.crew@example.com" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="280" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="CREW DETAILS" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=17;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="920" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="Hourly rate" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="366" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="20.00" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="366" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="Employment" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="FullTime" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="400" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="Weekly hours" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="434" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="24" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#FFB4AB;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="434" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="ERROR  FullTime requires 25-40 hours." style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#FFB4AB;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="481" width="920" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" value="No changes saved. Enter a corrected value below." style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="515" width="920" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="563" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" value="Weekly hours &gt; _" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=23;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="579" width="920" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" value="Validation state  /  Awaiting corrected input" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=16;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="619" width="920" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="WF3" name="WF3 Record listing">
+    <mxGraphModel dx="1000" dy="734" grid="0" gridSize="8" page="1" pageScale="1" pageWidth="1000" pageHeight="734" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="" style="rounded=0;html=0;strokeColor=#465160;fillColor=#161B22;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="734" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#242B35;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="&gt;_" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="32" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="MusicFestival  /  Console" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=16;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="66" y="10" width="680" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="—" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="864" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="□" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="×" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="956" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="VIEW ALL RECORDS" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=28;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="72" width="900" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="3 records   |   All roles   |   Illustrative data" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="112" width="920" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="153" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="101" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="178" width="70" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Alex Morgan" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="128" y="178" width="540" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="PERFORMER" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="178" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="Telephone  000000101" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="214" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="Email      alex.performer@example.com" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="244" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="Fee 1500.00   |   Genres: Rock, Pop" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="278" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="322" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="201" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="342" width="70" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="Taylor Green" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="128" y="342" width="540" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="CREW" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="342" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="Telephone  000000201" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="378" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="Email      taylor.crew@example.com" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="408" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="Hourly rate 20.00   |   FullTime   |   25 hrs/week" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="442" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="486" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="301" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="506" width="70" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" value="Jordan White" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="128" y="506" width="540" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" value="VENDOR" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="506" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v28" value="Telephone  000000301" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="542" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v29" value="Email      jordan.vendor@example.com" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="572" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v30" value="Business: Festival Kitchen" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="606" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v31" value="Categories: Food, Drinks, Merchandise" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="128" y="636" width="832" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v32" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="671" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v33" value="Press Enter to return to the main menu &gt; _" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=23;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="687" width="920" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="WF4" name="WF4 Delete confirmation">
+    <mxGraphModel dx="1000" dy="588" grid="0" gridSize="8" page="1" pageScale="1" pageWidth="1000" pageHeight="588" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v1" value="" style="rounded=0;html=0;strokeColor=#465160;fillColor=#161B22;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="588" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#242B35;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1000" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" value="&gt;_" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="24" y="10" width="32" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="MusicFestival  /  Console" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=16;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="66" y="10" width="680" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="—" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="864" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="□" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="910" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="×" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="956" y="9" width="30" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="DELETE RECORD" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=28;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="72" width="900" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="REVIEW THE SELECTED RECORD BEFORE CONFIRMING" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="112" width="920" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="153" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="301" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="178" width="70" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Jordan White" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="128" y="178" width="540" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="VENDOR" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="178" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="Telephone" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="000000301" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="230" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="Email" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="264" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v17" value="jordan.vendor@example.com" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="264" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v18" value="Business" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="298" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v19" value="Festival Kitchen" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="298" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v20" value="Categories" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=21;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="332" width="230" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="Food, Drinks, Merchandise" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=22;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="280" y="332" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="386" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="CONFIRM DELETION" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=18;fontColor=#FFDBA0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="407" width="920" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="v24" value="This removes record 301 and its dependent details." style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#F0F3F6;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="441" width="920" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v25" value="N = Cancel and keep record    Y = Delete record" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=20;fontColor=#B1BAC4;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="479" width="920" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="v26" value="" style="rounded=0;html=0;strokeColor=none;fillColor=#465160;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="524" width="920" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v27" value="Type Y or N &gt; _" style="text;html=0;whiteSpace=nowrap;overflow=hidden;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Consolas;fontSize=23;fontColor=#9CE5D0;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="540" width="920" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

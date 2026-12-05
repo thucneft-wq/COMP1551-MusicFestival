@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MusicFestival/MusicFestival.csproj" />
+    <!-- Compile the actual, unchanged form sources, not reimplemented UI mocks. -->
+    <Compile Include="../MusicFestival.Desktop/MainForm.cs" Link="Application/MainForm.cs" />
+    <Compile Include="../MusicFestival.Desktop/RecordForm.cs" Link="Application/RecordForm.cs" />
+    <Compile Include="../MusicFestival.Desktop/ConfirmationForm.cs" Link="Application/ConfirmationForm.cs" />
+    <Compile Include="../MusicFestival.Desktop/Theme.cs" Link="Application/Theme.cs" />
+    <Compile Include="../MusicFestival.Desktop/DesktopController.cs" Link="Application/DesktopController.cs" />
+    <!-- Used only by the explicitly selected offline lifecycle diagnostic. -->
+    <Compile Include="../MusicFestival.Desktop/PracticeRepository.cs" Link="Diagnostics/PracticeRepository.cs" />
+  </ItemGroup>
+</Project>

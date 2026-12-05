@@ -1,0 +1,304 @@
+COMP1551 Task 3 Steps 1-7 - Domain, MVC console, MySQL CRUD and search code paths
+Date: 20 October 2026. Workflow: CW Guided Build v1.
+
+SCOPE
+Core CRUD is implemented and supported by retained live evidence. The full
+coursework submission is not yet complete; see NEXT for the remaining deliverables.
+Target: .NET 8, already installed on the student's computer.
+The default executable now runs ConsoleView -> FestivalController -> FestivalService
+-> PersonRepository. Options 2 and 3 read existing MySQL records; option 1 prepares
+and saves a new record after explicit Y confirmation. Options 4 and 5 now edit
+and delete by PersonID with confirmation. Option 6 searches part of a name or email.
+Option 0 exits. Search is implemented and offline-tested; live search is NOT VERIFIED.
+See ../SEARCH_GUIDE.txt for its separate read-only acceptance checklist.
+VERIFIED from retained evidence: the student-run folder
+../Evidence/20261020-013219-8d4b5360 contains 40 passing checkpoints across
+38 application executions, including all-role Add/Edit/Delete and fresh-process
+persistence checks. The baseline, final and observed-at-end snapshots match.
+Supplementary original screenshots for IDs 309-311 are retained in
+../Evidence/Manual_Console_Screenshots_309_311; the final listing has six seed people.
+These historical records are distinct from offline tests and from a new live run.
+The 20 October comment/status review does not change executable statements, SQL,
+database contents, diagrams, screenshots or historical test results.
+
+RUN
+Close the previous application before rebuilding. Open PowerShell in Task3 and run:
+  .\Run-Local.ps1
+Enter the existing application username and password locally (never in chat).
+The launcher targets 127.0.0.1:3307 / comp1551_festival; it builds before requesting
+credentials, passes credentials only through the temporary process environment,
+and restores the environment on exit. Credentials are not saved in project files.
+Reading needs SELECT access to the eight existing tables. Add additionally needs
+INSERT on People, Performers, Crew, Vendors, PerformerGenres and VendorCategories.
+Edit additionally needs UPDATE on People, Performers, Crew and Vendors, plus
+INSERT/DELETE on the applicable link table. Delete needs DELETE on the same six
+record/link tables listed above. No writes are needed on Genres/ProductCategories.
+Do not grant ALL PRIVILEGES. Privilege changes need separate user approval;
+the comment/status review performs none.
+Do not rerun schema/seed, change old MySQL folders or use root to bypass errors.
+Choose 2, inspect the listing, press Enter, then choose 0. If the database still has
+the unchanged sample dataset, expect six people (two of each role), not three.
+Option 3 opens a role menu: 1 Performer, 2 Crew, 3 Vendor, 0 Back. Invalid input
+is rejected with a retry prompt. Back/EOF makes no database call. With unchanged
+sample data each role should show two people, including all role-specific details.
+Return with Enter; selecting 2 afterwards must still show all six people.
+If PowerShell blocks the script, report the exact error; do not disable policy.
+Visual Studio Ctrl+F5 still opens the menu, but without the process environment
+it will show a safe missing-credentials message for a data action.
+Or, in the Task3 folder:
+  dotnet run --project MusicFestival/MusicFestival.csproj
+  dotnet run --project MusicFestival/MusicFestival.csproj -- --oop-demo
+  dotnet run --project MusicFestival.Checks/MusicFestival.Checks.csproj
+The --oop-demo command preserves the original Step 1 demo. The Checks project is
+an executable local check suite, not dotnet test/xUnit. Run commands from Task3
+so global.json selects the installed .NET 8 SDK.
+The first build restores MySqlConnector 2.6.2 and its dependencies from NuGet.
+The Checks executable and --oop-demo do not contact MySQL. The default app does
+contact MySQL for listings, catalogues, ID lookups, duplicate-email checks and
+confirmed Add/Edit/Delete operations.
+
+READ IN THIS ORDER
+1. Models/Person.cs: abstract parent, private fields, read-only getters,
+   constructor, guarded UpdateContact, abstract Role and GetRoleDetails.
+2. Models/Role.cs and EmploymentType.cs: enums avoid arbitrary role/type strings.
+3. Models/Genre.cs and ProductCategory.cs: immutable catalogue identities/names.
+4. Models/Performer.cs: inheritance, base constructor, Fee and a copied genre list.
+5. Models/Crew.cs: hourly rate, employment type and hours validated together.
+6. Models/Vendor.cs: contact Name is inherited; BusinessName is the stall name.
+7. Program.cs, RunOopDemo: three different objects inside List<Person>; foreach invokes
+   each subclass's override. Console output belongs here, never inside models.
+8. Models/DomainValidation.cs: shared local checks matching SQL field capacities.
+9. Views/ConsoleView.cs: ReadLine receives text; TryParse safely converts it;
+   the range check accepts only menu options 0-6. A blank line is invalid;
+   null means the input stream ended and exits safely.
+10. Controllers/FestivalController.cs: Run repeats the menu with while; switch
+    routes each choice to an action method. break leaves switch, while return
+    leaves Run. ViewAll/ViewByRole call the service and catch safe RecordReadException;
+    AddRecord prepares a candidate, confirms, saves and handles duplicate-email recovery.
+    Edit/Delete now load by ID, preview and confirm before calling the service.
+    The view owns the Enter-to-return pause.
+11. Program.cs, Main: construct repository/service/view/controller and start Run. TextReader and
+    TextWriter are supplied so MenuChecks can test with strings instead of a keyboard.
+12. Repositories/IPersonRepository.cs: the contract for reads, catalogues, email
+    checks, Insert, GetById, Update and Delete. Tests replace only
+    this contract with a stub, while exercising the real service/controller/view.
+13. Services/FestivalService.cs: coordinates GetAll/GetByRole, rejects unsaved/duplicate IDs
+    across the returned collection and orders the list. Add/Edit validate details,
+    catalogue membership and email uniqueness; Delete requires a saved identity.
+    It contains no SQL or Console.
+14. Repositories/PersonRepository.cs: opens MySQL, runs three fixed SELECT queries
+    in one read-only RepeatableRead transaction, and releases resources with using.
+    Shared rows, genre links and category links belong to the same read snapshot.
+15. Repositories/PersonMaterializer.cs: maps one SQL person row plus related lists
+    into Performer, Crew or Vendor using the already-validated constructors.
+    It rejects missing/multiple/mismatched subtypes. Invalid data is not hidden as
+    an empty list; the controller displays an error without partially listing people.
+16. Repositories/DatabaseSettings.cs: builds a connection string safely from process
+    settings. TLS is required; certificate identity verification is not enabled by
+    Required mode. This local-loopback setup is not a production remote TLS policy.
+    Do not print connection strings, passwords or raw driver exceptions.
+
+EXAMPLE: WHY TWO GENRES ARE STILL ONE PERSON
+People contains PersonID 101 once. PerformerGenres contains (101,1) and (101,2).
+ReadGenres groups these as Dictionary<int,List<Genre>>: key 101 has [Rock, Pop].
+The row loop creates one Performer with that list. It does not create one Performer
+per relationship row. Vendor categories use the same pattern.
+The SELECTs use a typed @Role parameter, never concatenated console input.
+Existing writes also use typed parameters. Any additional queries must retain this rule.
+
+STEP 4: VIEW RECORDS BY ROLE
+ReadRole returns Role? (a role or null for Back/EOF). The numbered menu maps 1 to
+Role.Performer, 2 to Role.Crew and 3 to Role.Vendor explicitly: the enum itself starts
+at zero, while menu zero is Back. These are not interchangeable numeric values.
+Controller passes a valid selection to service.GetByRole. Service validates the enum,
+calls repository.GetByRole, validates identities/ordering, and rejects mixed roles.
+Repository reuses ReadRecords(Role?) for both list actions. All three SQL queries
+use WHERE (@Role IS NULL OR p.Role = @Role). DBNull means no filter (View all);
+otherwise the parameter contains Performer, Crew or Vendor, not menu numbers.
+The role filter applies to people AND related links, avoiding unrelated link rows.
+Returned objects still pass through the same materializer/model validation.
+This filters in MySQL, not by loading every person and filtering them in the view.
+Selected-role results are refreshed on each request and never replace the full list.
+The role selector has a Back route, actionable input errors and role-specific empty
+messages, following the relevant UI/UX Pro Max guidance without a visual redesign.
+
+DESIGN DETAILS
+PersonId = 0 denotes a new unsaved candidate. A positive ID represents an existing
+identity supplied by the repository; manual positive IDs in the OOP demo are only
+fixtures. PersonId and Role have no setters. There is no static in-memory ID counter.
+
+UpdateContact and each UpdateDetails validate ALL arguments before assigning fields.
+This prevents a failed method call from half-changing an object. It does not make
+two separate calls (UpdateContact followed by UpdateDetails) one atomic operation.
+The implemented Edit flow builds a separate complete candidate, validates it, then
+persists related changes in one database transaction. Later listings read saved
+state again. Object guards are not a replacement for SQL transactions.
+
+The exact 2 genres / 3 categories baseline is guarded in the entities so a public
+UpdateDetails call cannot leave an invalid local object. This makes the UML's
+guarded domain updates concrete. FestivalService now coordinates reading and stored
+identity checks, and validates Add/Edit including catalogue membership and email uniqueness.
+Counts remain subject to the existing lecturer-clarification note; do not silently
+change them. They are not enforced persistently by SQL PK/FK constraints alone.
+
+Input lists are copied, and getters return read-only wrappers. Catalogue objects
+are immutable. Mutating a caller's list cannot change an existing person.
+Duplicate genres/categories are checked by their IDs, not object references/names.
+Positive catalogue IDs are a local check; existence in MySQL still requires the
+repository/database. Two people can use the same catalogue item.
+
+Money matches DECIMAL(10,2), including the existing decision not to assume currency
+or prohibit negative amounts. Values with excess precision are rejected, not rounded.
+Text is trimmed; empty/whitespace-only values and overlong values are rejected.
+C# string Length counts UTF-16 code units, so length validation is conservative
+for supplementary Unicode characters relative to MySQL character counts.
+Email whitespace is rejected; this is NOT full email syntax validation or a global
+uniqueness check. ConsoleView.Add now uses TryParse to recover from invalid numbers.
+Root credentials must not be put in this project. Use the existing restricted
+application database account, not the setup root account.
+
+AI ATTRIBUTION AND SOURCES
+The C# code between BEGIN/END quotation comments was generated with OpenAI ChatGPT
+on 18 October 2026 from the coursework, approved Task 1 baseline, Class Diagram and
+SQL scripts. The student must read, understand and adapt it. The brief requires
+quoted and referenced AI-generated text AND source code; confirm the acceptable
+executable-code quotation convention with the lecturer before submission.
+The Step 2 menu, controller, checks and entry-point changes were AI-generated on
+19 October 2026. Task 1 was approved by the student on that date. Its requirements
+are unchanged by Step 2; menu text follows draw.io wireframe WF1.
+Lecture 2, pp. 14, 16 and 21-22: keyboard input, conditions, switch and while.
+TryParse is a defensive adaptation of numeric conversion to satisfy the brief's
+invalid-input behaviour, not a claim that the lecture explicitly uses TryParse.
+
+Kapinchev, K. (n.d.), Lecture 3 Object-Oriented Applications, pp. 10-13:
+constructors; Lecture 4 Principles of Object-Oriented Programming, pp. 7-8,
+13-18 and 22-23: properties, inheritance, abstract and override.
+Supplied teaching materials, University of Greenwich.
+Class Diagram: Coursework Working/diagrams/drawio/Class_Diagram.drawio.
+SQL: Coursework Working/database/databasescheme.sql and sampledata.sql.
+Step 3 service, repository, materializer, launcher, wiring and checks were generated
+with OpenAI ChatGPT on 19 October 2026. SQL reads reuse the approved schema; these
+helper types are implementation refinements, not new coursework business requirements.
+MySqlConnector is a community ADO.NET provider, distinct from Oracle MySql.Data.
+Official package/API documentation (accessed 19 October 2026):
+https://www.nuget.org/packages/MySqlConnector/2.6.2
+https://mysqlconnector.net/api/mysqlconnector/mysqlconnection/begintransaction/
+https://mysqlconnector.net/connection-options/
+Microsoft Learn, C# inheritance and properties (accessed 18 October 2026):
+https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/inheritance
+https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/using-properties
+
+STEP 5: ADD RECORD
+1. Option 1 -> choose role. Back returns without database access.
+2. Controller asks the service for the relevant catalogue (Performer or Vendor).
+   These are existing SQL IDs, not hard-coded menu positions; Crew needs no catalogue.
+3. ConsoleView.Add reads common fields and role-specific fields. Enter decimal money
+   with '.', e.g. 15.50. Invalid fields are retried without losing earlier fields.
+   Type /cancel at an input prompt to abandon the candidate. EOF also cancels.
+4. The object still has PersonId=0, meaning unsaved; the user does not choose its ID.
+   Preview uses polymorphic GetRoleDetails. N, Enter or /cancel does not save.
+5. Y calls FestivalService.Add: recheck domain rules, selected catalogue IDs and
+   EmailExists. A duplicate offers another email, preserving all other fields and
+   requiring confirmation again. MySQL's unique email constraint handles races too.
+6. PersonRepository.Add opens one transaction, inserts People, reads LastInsertedId,
+   inserts the matching role row, then two PerformerGenres or three VendorCategories
+   links where applicable. All commands use typed parameters and the same transaction.
+7. Commit succeeds -> return generated PersonID -> print success. A pre-commit error
+   disposes the uncommitted transaction, rolling it back. Network loss during Commit
+   has an unknown outcome: check View all/email before retrying; never auto-retry.
+   Auto-increment IDs can have gaps after failures; do not assume the next exact ID.
+8. The candidate object's immutable ID remains zero. The saved ID is returned to the
+   controller; a later View all reconstructs a saved object with its positive ID.
+
+Partial classes keep ConsoleView and PersonRepository as single types split across
+files for teaching; they do not create extra runtime objects or extra architecture layers.
+Focused UI/UX guidance influenced cancellation, clear recovery prompts and preview.
+That implementation step did not redesign the approved wireframes. Later report
+updates added verified evidence and synchronised the class diagram with the code.
+
+Step 5 code and checks were AI-generated with OpenAI ChatGPT on 20 October 2026
+under the quotation/reference convention above. Official docs accessed that date:
+https://mysqlconnector.net/api/mysqlconnector/mysqlcommand/lastinsertedid/
+https://mysqlconnector.net/api/mysqlconnector/mysqltransaction/dispose/
+https://dev.mysql.com/doc/refman/8.4/en/commit.html
+
+STEP 6: EDIT AND DELETE
+Option 4 asks for a positive PersonID; 0, /cancel or EOF returns without saving.
+GetById runs filtered SQL reads using @PersonID; a missing ID produces a safe
+message and returns to the menu. No empty or invented record is edited.
+
+Edit shows the current values in square brackets. Enter keeps a value; typing a
+replacement validates that field; /cancel abandons the form. ID and role cannot
+be edited. ReadPerson constructs a separate replacement object with the same ID.
+Even after partial input, cancellation cannot mutate the original object.
+
+FestivalService.Edit checks domain rules and catalogue membership. EmailExists
+receives excludeId=the current PersonID, so keeping your own email is valid.
+Another person's email is rejected. A duplicate detected by MySQL during Update
+also offers correction and requires a fresh confirmation.
+
+Update re-reads after locking the parent row and compares persisted fields with
+the original preview. Missing/deleted/stale records fail without a successful
+commit. A cooperating application writer takes the same parent lock first.
+SQL updates common fields and the matching subtype, then replaces only that
+person's genre/category links inside one transaction.
+UseAffectedRows=false makes unchanged-but-matched rows count as valid updates.
+
+Option 5 prints ID, contact and role-specific details before confirmation.
+Only Y calls Delete; N, Enter, /cancel or EOF cancels. The prompt warns that there
+is no application Undo. Delete removes that person's link rows, subtype row and
+People row in FK-safe order, in one transaction. Shared Genres/ProductCategories
+are never deleted. SQL is parameterized by ID; no unrestricted DELETE is used.
+
+Write-time conflict detection is based on persisted values, not object references,
+formatted display strings or relationship order. It adds no version column or
+schema migration. Concurrent behaviour with external writers still needs testing;
+the offline checks do not prove database isolation or rollback.
+
+Current IPersonRepository operations include GetById(int), Update(original,replacement),
+Delete(original). The extra original snapshot supports conflict checks. These
+signatures were reconciled with the editable class diagram and report Section 3
+on 20 October 2026. The comment/status review does not change those signatures.
+
+Step 6 code/checks were AI-generated with OpenAI ChatGPT, 20 October 2026.
+UI/UX Pro Max informed destructive-action confirmation and safe cancellation.
+The routing CLI was unavailable in offline cache; no package was installed.
+Official references checked for this step:
+https://mysqlconnector.net/connection-options/ (UseAffectedRows)
+https://dev.mysql.com/doc/refman/8.4/en/innodb-locking-reads.html (FOR UPDATE)
+
+COMMENT REVIEW
+OpenAI ChatGPT assisted with the 20 October 2026 comment/status revision.
+Comments explain layer responsibilities, candidate versus saved identity, input
+cancellation, validation, mapping, typed parameters, transaction boundaries and
+uncertain commit outcomes. They are explanations of existing behaviour, not new
+features or proof that a failure path has been exercised on MySQL.
+The line-based percentage counts whole-line // comments (including XML docs and
+attribution) against nonblank lines in the 22 main application .cs files. It excludes
+bin, obj, the Checks project and the evidence helper. This is not an official
+marking formula; meaningful explanation matters more than hitting an exact ratio.
+After this revision: 558 comment-only lines / 1,900 nonblank lines = 29.37%.
+The unchanged offline suite was rerun: 309 passed, 0 failed. This rerun did not
+connect to MySQL and does not replace or modify the retained live test results.
+Read one comment block, then trace its method in the order above. For example:
+ConsoleView.ReadPerson returns a candidate -> FestivalService.Add validates it ->
+PersonRepository.Insert commits rows -> the controller displays the returned ID.
+
+NEXT
+Prepare the mandatory video demonstration and explanation. Review accurate student
+identity details and the module's AI declaration requirements before submission.
+Package the required report PDF and C# source ZIP against the coursework brief.
+Keep the approved genre/category interpretation pending lecturer clarification.
+Partial-name/email search is implemented with offline checks; live search acceptance
+and corresponding report/diagram updates are pending. Other optional extensions
+remain unimplemented. The existing report and historical evidence are unchanged.
+Retained tests support the exercised CRUD paths, not every possible failure.
+Forced rollback, interrupted connections, denied permissions and concurrent-writer
+behaviour still need isolated-database tests if pursued. Do not perform these on
+the coursework data without separate approval.
+Do not delete seed records, rerun schema/seed, or assume the next generated ID.
+Preserve the raw run folder and original screenshots; comment-only rebuilds may
+change assembly hashes, so the recorded DLL hash identifies the historical run.
+Step 4 code/checks were AI-generated on 20 October 2026 under the same attribution
+convention. ../VERIFICATION_STEP4.txt is a historical step-specific record, not the
+current all-role verification summary.
